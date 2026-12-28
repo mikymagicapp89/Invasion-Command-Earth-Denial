@@ -1,11 +1,11 @@
 # Privacy Policy — Invasion Command: Earth Denial
 
 **Package ID:** `com.invasioncommand.earthdenial`  
-**Version:** `v25.0.1`  
+**Version:** `v28.1.1`  
 **Developer / Contact:** [mikymagicapp89@gmail.com](mailto:mikymagicapp89@gmail.com)  
-**Last Updated:** December 17, 2026
+**Last Updated:** December 28, 2026
 
-This Privacy Policy explains how **Invasion Command: Earth Denial** ("the App") handles information when you install and play the game on Android devices. We are committed to respecting your privacy: the App requires **no user account or registration**, displays **no forced ads (no banners or forced interstitial popups)**, and never sells or rents your personal contacts, photos, or messages.
+This Privacy Policy explains how **Invasion Command: Earth Denial** ("the App") handles information when you install and play the game on Android devices. We are committed to respecting your privacy: the App requires **no user account or registration**, contains **100% zero third-party advertisements (no banners, no interstitials, and no video ad SDKs)**, and never sells or rents your personal contacts, photos, or messages.
 
 ---
 
@@ -16,29 +16,30 @@ We do not operate proprietary user-tracking servers and do not collect your name
 
 ## 2. Optional Approximate Location (`MY GPS` Feature)
 - The App requests the optional Android permission `ACCESS_COARSE_LOCATION` **only** if you explicitly tap the **MY GPS** button in the custom map importer to generate a playable street-map sector around your hometown.
-- When requested, your approximate latitude and longitude are transmitted securely over HTTPS directly to public **OpenStreetMap** services (Nominatim / Overpass API) strictly to fetch public road, water, park, and building geometry. Map data is © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL).
+- When requested, address and reverse-GPS lookups use Android's built-in platform `Geocoder` (or offline coordinates), and your approximate bounding-box coordinates are transmitted securely over HTTPS directly to public read-only **OpenStreetMap Overpass API** mirrors strictly to fetch public road, water, and park geometry. Map data is © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL).
 - Location data is processed **ephemerally** for map generation only. We do not store your location on our own servers, track your movement in the background, or share your location with advertisers.
 - You can play the entire 17-city campaign and import any city by typing its name manually without ever granting location permission.
 
 ---
 
 ## 3. In-App Purchases (Google Play Billing)
-The App is free to download and offers optional in-app purchases processed exclusively by **Google Play Billing** (5 one-time non-consumable unlocks and 2 optional repeatable credit packs):
+The App is free to download and offers optional in-app purchases processed exclusively by **Google Play Billing** (21 one-time non-consumable unlocks and 7 optional repeatable consumables, 100% zero-server with no auto-renewing subscriptions):
 
-- `starter_supreme_offer` & `supreme_earth_bundle` — Supreme Earth Bundle (48-hour welcome flash offer or standard price: Full Command Edition, Vanguard Pack, Supreme Crown, and +100 CR).
-- `full_command_edition` — Full Command Edition (all 17 cities, unlimited address/GPS maps, 120×80 map editor, Daily 2X CR & Streak Shield, Endless Survival, 2P Co-Op, Hardcore, and Chaos Mutators).
-- `paladin_vanguard_pack` — Paladin & Super-Weapons Vanguard Pack (instant unlock of all 4 Paladins at LV 3, doctrines, super-units, and +50 CR).
-- `commander_prestige_pack` — Commander Prestige Pack (expands custom/GPS map slots from 3 to 12, permanent 2X Paladin XP, Prestige insignia, and +60 CR).
-- `war_chest_150cr` & `orbital_treasury_500cr` — Optional repeatable consumable Command Credit packs (+150 CR / +500 CR).
+- `recruit_emergency_kit` — One-time Recruit Emergency Breaker Kit (+100 Quantum Diamonds and 4 Orbital Siege-Savers).
+- `starter_supreme_offer`, `supreme_earth_bundle`, `full_command_edition` & `omega_all_access_bundle` — Campaign & VIP Command Editions unlocking all 17 cities, unlimited GPS maps, 3x/4x Turbo Speed, and complete Exo-Mech / Prototype rosters.
+- `paladin_vanguard_pack` & `commander_prestige_pack` — Vanguard Arsenal & Commander Prestige permanent progression packs.
+- `hero_vulcan`, `hero_spectre`, `hero_tempest` & `elite_specialists_pack` — Individual Elite Specialist DLC Exo-Mechs or the 3-Mech Elite Specialists Pack.
+- `hero_goliath`, `hero_frost`, `hero_seraph`, `hero_nemesis` & `titan_mech_division_pack` — Individual Titan Division Heavy DLC Exo-Mechs or the 4-Mech Titan Mech Division Pack.
+- `tower_tesla_cryo`, `tower_himars_mlrs`, `tower_hive_carrier`, `tower_helios_laser` & `black_project_weapons_pack` — Individual Black-Project Prototype DLC Weapons or the 4-Weapons Pack.
+- `commander_season_ticket` & `vip_supply_card_30d` — Prepaid 30-Day Offline Season Pass Elite Track ticket and 30-Day Offline VIP Orbital Supply Card (zero auto-renewal).
+- `diamond_pouch_80`, `war_chest_150cr`, `orbital_treasury_500cr`, `diamond_vault_1200` & `diamond_reserve_2800` — Optional repeatable consumable Quantum Diamond packs (+80 to +2,800 Diamonds).
 
-We never see, collect, or store your credit card or payment instrument details. **Any in-app purchase permanently removes all optional reward video buttons inside the App.** All billing transactions and purchase restoration are governed by the [Google Privacy Policy](https://policies.google.com/privacy).
+We never see, collect, or store your credit card or payment instrument details. All billing transactions and purchase restoration are governed by the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ---
 
-## 4. Optional Rewarded Video Ads (Google AdMob) & Consent
-- For free-tier players only, the App may offer **strictly voluntary, user-initiated Rewarded Video Ads** powered by **Google AdMob** (for example, to earn an extra daily GPS map import, double mission credits, or a one-time battlefield orbital continue). The App never shows forced banner ads or interruptive pop-up ads, and optional ads are permanently disabled once you make any in-app purchase.
-- When optional ads are enabled, Google AdMob may process the **Android Advertising ID (`AD_ID`)**, approximate IP-derived region, and device diagnostics to serve and measure ads. In the European Economic Area (EEA), UK, and Switzerland, the App uses Google's **User Messaging Platform (UMP)** to request your GDPR consent choice prior to serving personalized ads.
-- You can reset or delete your Advertising ID at any time in your Android device settings (*Settings → Google → Ads*).
+## 4. Zero Third-Party In-App Advertising Networks
+- The App contains **zero third-party in-app advertising SDKs** (no banner ads, no interstitial popups, and no rewarded video ad networks). We never sell your personal data or serve third-party ads inside the App.
 
 ---
 
