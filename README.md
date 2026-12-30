@@ -1,9 +1,9 @@
 # Privacy Policy — Invasion Command: Earth Denial
 
 **Package ID:** `com.invasioncommand.earthdenial`  
-**Version:** `v30.1.0` (`versionCode 59`)  
+**Version:** `v31.0.0` (`versionCode 60`)  
 **Developer / Contact:** [mikymagicapp89@gmail.com](mailto:mikymagicapp89@gmail.com)  
-**Last Updated:** December 29, 2026
+**Last Updated:** December 30, 2026
 
 This Privacy Policy explains how **Invasion Command: Earth Denial** ("the App") handles information when you install and play the game on Android devices. We are committed to respecting your privacy: the App plays **100% offline anywhere**, requires **no mandatory user account or registration**, contains **100% zero third-party advertisements (no banners, no interstitials, and no video ad SDKs)**, and never sells or rents your personal contacts, photos, microphone audio, or messages.
 
@@ -23,24 +23,24 @@ We do not operate proprietary user-tracking servers and do not collect your name
 ---
 
 ## 3. In-App Purchases, Optional Monthly VIP Subscription & Transparent Drop-Rate Disclosures (Google Play Billing)
-The App is free to download and offers optional digital purchases processed exclusively by **Google Play Billing** (**31 Google Play Billing Products**: `21` one-time non-consumable unlocks, `9` optional repeatable consumables, and `1` optional auto-renewing monthly subscription — 100% zero custom backend server):
+The App is free to download and offers optional digital purchases processed exclusively by **Google Play Billing** (**31 Google Play Billing Products**: `21` one-time non-consumable unlocks, `9` optional repeatable consumables spanning `0,99 € – 99,99 €`, and `1` optional `9,99 €/mese` auto-renewing monthly subscription — 100% zero custom backend server):
 
-### A. 21 One-Time Non-Consumable Unlocks (`INAPP`)
-- `recruit_emergency_kit` (`0,99 € / $0.99`) — One-time Recruit Emergency Breaker Kit (+100 Quantum Diamonds and 4 Orbital Siege-Savers).
-- `starter_supreme_offer` (`4,99 € / $4.99`), `supreme_earth_bundle` (`6,99 € / $6.99`), `full_command_edition` (`4,99 € / $4.99`) & `omega_all_access_bundle` (`19,99 € / $19.99` *Omega Commander Founder's Edition*) — Campaign & Founder's Command Editions unlocking all 17 3D cities, unlimited GPS maps, 3x/4x VIP Turbo Speed, and base `1★ / LV 3` Exo-Mech, Prototype, Super-Unit & Doctrine rosters.
-- `paladin_vanguard_pack` (`2,49 € / $2.49`) & `commander_prestige_pack` (`2,99 € / $2.99`) — Vanguard Arsenal (4 Core LV 3 Exo-Mechs, all 7 Elite Super-Units, all 7 Special Doctrines & +25 Diamonds) and Commander Prestige permanent progression packs (Dual-Mech 3-Squadron Bay, 4th Relic Slot, +50% Budget Boost, 3x/4x Speed & +80 Diamonds).
-- `hero_vulcan`, `hero_spectre`, `hero_tempest` (`1,99 € / $1.99` each) & `elite_specialists_pack` (`3,99 € / $3.99`) — Individual Elite Specialist 3D Exo-Mechs or the 3-Mech Elite Specialists Pack.
-- `hero_goliath`, `hero_frost`, `hero_seraph`, `hero_nemesis` (`1,99 € / $1.99` each) & `titan_mech_division_pack` (`4,99 € / $4.99`) — Individual Titan Division Heavy 3D Exo-Mechs or the 4-Mech Titan Mech Division Pack.
-- `tower_tesla_cryo`, `tower_himars_mlrs`, `tower_hive_carrier`, `tower_helios_laser` (`1,99 € / $1.99` each) & `black_project_weapons_pack` (`4,99 € / $4.99`) — Individual Black-Project Prototype 3D Weapons or the 4-Weapons Pack.
+### A. 21 One-Time Non-Consumable Unlocks (`INAPP`, `1,99 € – 49,99 €`)
+- `recruit_emergency_kit` (`1,99 € / $1.99`) — First-purchase pack: +180 Quantum Diamonds (unlocks Act II), 2 Wonder Aegis Domes & 1 Miracle Wonder Rebuild.
+- `full_command_edition` (`7,99 € / $7.99`), `starter_supreme_offer` (`9,99 € / $9.99`), `supreme_earth_bundle` (`14,99 € / $14.99`) & `omega_all_access_bundle` (`49,99 € / $49.99` *Omega Commander Founder's Edition*) — Campaign & Founder's Command Editions unlocking all 17 3D cities, unlimited World GPS maps, Map Editor, Hardcore/Ultra, Endless & Co-Op, and base `1★ / LV 3` Exo-Mech & Prototype rosters (+250 to +1,200 Quantum Diamonds).
+- `paladin_vanguard_pack` (`6,99 € / $6.99`) & `commander_prestige_pack` (`7,99 € / $7.99`) — Vanguard Pack (3 Core LV3 Exo-Mechs, 3rd Air Fleet Deck Slot & +150 Diamonds) and Commander Prestige permanent progression pack (+50% Mission Budget Boost, 3-Mech Squadron Bay, 4th Relic Slot, 12 Map Slots, 2X Mech XP, 3x/4x Turbo & +250 Diamonds).
+- `hero_vulcan`, `hero_spectre`, `hero_tempest` (`4,99 € / $4.99` each, +80 Diamonds) & `elite_specialists_pack` (`11,99 € / $11.99`, +250 Diamonds) — Individual Elite Specialist 3D Exo-Mechs or the 3-Mech Elite Specialists Pack.
+- `hero_goliath`, `hero_frost`, `hero_seraph`, `hero_nemesis` (`7,99 € / $7.99` each, +120 Diamonds) & `titan_mech_division_pack` (`24,99 € / $24.99`, +500 Diamonds) — Individual Heavy Titan Division 3D Exo-Mechs or the 4-Mech Titan Mech Division Pack.
+- `tower_tesla_cryo`, `tower_himars_mlrs`, `tower_hive_carrier`, `tower_helios_laser` (`5,99 € / $5.99` each, +100 Diamonds) & `black_project_weapons_pack` (`17,99 € / $17.99`, +400 Diamonds) — Individual Black-Project Prototype 3D Weapons or the 4-Weapons Pack.
 
-### B. 9 Repeatable Consumables (`INAPP`)
-- `commander_season_ticket` (`2,99 € / $2.99`) & `vip_supply_card_30d` (`3,99 € / $3.99`) — Prepaid 30-Day Offline Season Pass Elite Track ticket (+35 Diamonds & Wonder Dome) and 30-Day Offline Prepaid VIP Orbital Supply Card (570 Diamonds total across 30 days; zero auto-renewal).
-- `diamond_pouch_80` (`0,99 € / $0.99` -> `+80 💎` / `160 💎` `2X First Buy`), `war_chest_150cr` (`1,99 € / $1.99` -> `+180 💎` / `360 💎` `2X First Buy`), `orbital_treasury_500cr` (`4,99 € / $4.99` -> `+500 💎` / `1,000 💎` `2X First Buy`), `diamond_vault_1200` (`9,99 € / $9.99` -> `+1,200 💎` / `2,400 💎` `2X First Buy`), `diamond_reserve_2800` (`19,99 € / $19.99` -> `+2,800 💎` / `5,600 💎` `2X First Buy`), `diamond_dynasty_7500` (`49,99 € / $49.99` -> `+8,500 💎` / `17,000 💎` `2X First Buy`), and `diamond_imperium_16000` (`99,99 € / $99.99` -> `+18,500 💎` / `37,000 💎` `2X First Buy`).
+### B. 9 Repeatable Consumables (`INAPP`, `0,99 € – 99,99 €`)
+- `commander_season_ticket` (`6,99 € / $6.99`) & `vip_supply_card_30d` (`6,99 € / $6.99`) — 30-Day Elite Season Pass (+150 instant Diamonds, +650 tier Diamonds, 5 Crates, Tier-15 3D Skin & 1 Miracle Wonder Rebuild) and 30-Day Tactical VIP Pass (+200 instant Diamonds + 20 Diamonds/day = 800 total, 1 Siege-Saver/day & 3x/4x Turbo Speed; zero auto-renewal).
+- `diamond_pouch_80` (`0,99 € / $0.99` -> `+80 💎` / `160 💎` `2X First Top-Up`), `war_chest_150cr` (`1,99 € / $1.99` -> `+170 💎` / `340 💎` `2X First Top-Up`), `orbital_treasury_500cr` (`4,99 € / $4.99` -> `+460 💎` / `920 💎` `2X First Top-Up`, or `+650 💎` via Orbital War Vault), `diamond_vault_1200` (`9,99 € / $9.99` -> `+1,000 💎` / `2,000 💎` `2X First Top-Up`), `diamond_reserve_2800` (`19,99 € / $19.99` -> `+2,200 💎` / `4,400 💎` `2X First Top-Up`), `diamond_dynasty_7500` (`49,99 € / $49.99` -> `+6,000 💎` / `12,000 💎` `2X First Top-Up`), and `diamond_imperium_16000` (`99,99 € / $99.99` -> `+13,500 💎` / `27,000 💎` `2X First Top-Up`).
 
 ### C. 1 Optional Auto-Renewing Monthly Subscription (`SUBS`)
-- `vip_supreme_monthly_sub` (Base Plan ID: `monthly-vip`, `4,99 €/mese` / `$4.99/mo` — *Supreme Commander VIP Monthly Club*) — Grants `+200 💎` per monthly billing cycle plus `+25 💎/day`, `24h` Orbital Patrol Chest capacity (+1 Free Fast Patrol/day), Unlimited Free Quick Sweeps, Simultaneous `3-Mech Squadron` Bay access, and `3x/4x` VIP Turbo Speed. Auto-renews monthly through Google Play unless canceled at least 24 hours before the end of the current period in **Google Play -> Payments & subscriptions -> Subscriptions**.
+- `vip_supreme_monthly_sub` (Base Plan ID: `monthly-vip`, `9,99 €/mese` / `$9.99/mo` — *Supreme Commander VIP Monthly Club*) — Grants `+350 💎` per monthly billing cycle plus `+35 💎/day` (`+1,400 Diamonds/mo`), `6 Free 3-Star Quick Sweeps/day`, `24h` Orbital Patrol `+50%` & `1 Free Fast Patrol/day`, and `Active 3-Mech Bay & 6th Air Slot`. Auto-renews monthly through Google Play unless canceled at least 24 hours before the end of the current period in **Google Play -> Payments & subscriptions -> Subscriptions**.
 
-**Randomized Virtual Items Disclosure:** All in-game 3D Command Crates and Alien Relic Capsules display **live, exact percentage (`%`) drop-rate tables** (`ⓘ Odds (%)`) directly prior to opening, feature guaranteed Epic (`10/10`) and Mythic (`30/30`) Pity counters, eliminate `0%` maxed pools automatically, and convert any `5★` excess into `✨ Starlight Shards`.
+**Randomized Virtual Items Disclosure:** All in-game 3D Command Crates (`60 💎` single / `540 💎` 10-pull) and Alien Relic Capsules display **live, exact percentage (`%`) drop-rate tables** (`ⓘ Odds (%)`) directly prior to opening, feature guaranteed Epic (`10/10`) and Mythic (`30/30`) Pity counters, eliminate `0%` maxed pools automatically, and convert any `5★` excess into `✨ Starlight Shards`.
 
 We never see, collect, or store your credit card or payment instrument details. All billing transactions, subscription management, and purchase restoration are governed by the [Google Privacy Policy](https://policies.google.com/privacy).
 
@@ -87,4 +87,4 @@ Your campaign progress, stars, credits, Quantum Diamonds, Exo-Mech levels/awaken
 
 ---
 
-*© 2026 Invasion Command Studio — Invasion Command: Earth Denial (`v30.1.0`, `versionCode 59`).*
+*© 2026 Invasion Command Studio — Invasion Command: Earth Denial (`v31.0.0`, `versionCode 60`).*
